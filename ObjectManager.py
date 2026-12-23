@@ -90,7 +90,6 @@ class Object:
 
         # Рисуем динозавра
         screen.blit(self.sprite_dinosaur, self.rect_dinosaur)
-        pygame.draw.rect(screen, (255, 0, 0), self.rect_dinosaur, 2)
 
         # Движение препятствий 
         for obstacle in self.obstacles[:]:
@@ -110,7 +109,6 @@ class Object:
                 else:
                     screen.blit(sprite, rect)
 
-            pygame.draw.rect(screen, (255, 0, 0), rect, 2)
 
         # Появление препятствий 
         self.spawn_timer += 1
