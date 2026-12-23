@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.vscode/
+
+# Игнорируем всё внутри checkpoints...
+checkpoints/*
+# ...но не игнорируем саму папку (чтобы Git мог зайти внутрь)
+!checkpoints/
+
+# Игнорируем все tar-файлы
+*.tar
+
+# ...но ДЕЛАЕМ ИСКЛЮЧЕНИЕ для самого последнего чекпоинта
+!checkpoints/dqn_latest.tar
