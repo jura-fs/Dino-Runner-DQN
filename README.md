@@ -9,6 +9,11 @@
 
 ---
 
+
+
+![Демо](Dino Runner Demo.gif)
+
+
 ## Особенности
 
 - Реализация DQN на **PyTorch**
