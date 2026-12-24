@@ -11,7 +11,7 @@
 
 
 
-![Демо](Dino Runner Demo.gif)
+![Демо](<Dino Runner Demo.gif>)
 
 
 ## Особенности
